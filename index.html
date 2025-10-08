@@ -7,6 +7,8 @@
     <title>Dynamic Table</title>
 </head>
 <body>
+    <h1>DYNAMIC TABLE USING JAVASCRIPT</h1>
+
     <table id="dynamic-table">
         <thead>
             <tr>
@@ -40,9 +42,14 @@
         }
 
         function removeRow(button) {
+            // Traverse up from the button: button -> td -> tr (the row to remove)
             var row = button.parentNode.parentNode;
             row.parentNode.removeChild(row);
         }
+
+        
+
     </script>
 </body>
 </html>
+
